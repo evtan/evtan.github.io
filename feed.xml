@@ -1,22 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>Blog Name</title>
-  <subtitle>Blog subtitle</subtitle>
-  <id>http://blog.url.com/blog</id>
-  <link href="http://blog.url.com/blog"/>
-  <link href="http://blog.url.com/feed.xml" rel="self"/>
+  <title>Evan Tan</title>
+  <id>https://evan-tan.com/blog</id>
+  <link href="https://evan-tan.com/blog"/>
+  <link href="https://evan-tan.com/feed.xml" rel="self"/>
   <updated>2024-11-11T00:00:00+00:00</updated>
   <author>
-    <name>Blog Author</name>
+    <name>Evan Tan</name>
   </author>
   <entry>
     <title>Individuation and the Will to Meaning</title>
-    <link rel="alternate" href="http://blog.url.com/blog/2024/11/11/individuation-and-the-will-to-meaning/"/>
-    <id>http://blog.url.com/blog/2024/11/11/individuation-and-the-will-to-meaning/</id>
+    <link rel="alternate" href="https://evan-tan.com/blog/2024/11/11/individuation-and-the-will-to-meaning/"/>
+    <id>https://evan-tan.com/blog/2024/11/11/individuation-and-the-will-to-meaning/</id>
     <published>2024-11-11T00:00:00+00:00</published>
     <updated>2024-11-13T15:20:19+08:00</updated>
     <author>
-      <name>Article Author</name>
+      <name>Evan Tan</name>
     </author>
     <content type="html">&lt;hr&gt;
 
@@ -99,12 +98,12 @@
   </entry>
   <entry>
     <title>Contemplating the Infinite under Finite conditions</title>
-    <link rel="alternate" href="http://blog.url.com/blog/2023/06/02/contemplating-the-infinite-under-finite-conditions/"/>
-    <id>http://blog.url.com/blog/2023/06/02/contemplating-the-infinite-under-finite-conditions/</id>
+    <link rel="alternate" href="https://evan-tan.com/blog/2023/06/02/contemplating-the-infinite-under-finite-conditions/"/>
+    <id>https://evan-tan.com/blog/2023/06/02/contemplating-the-infinite-under-finite-conditions/</id>
     <published>2023-06-02T00:00:00+00:00</published>
     <updated>2024-11-11T18:33:04+08:00</updated>
     <author>
-      <name>Article Author</name>
+      <name>Evan Tan</name>
     </author>
     <content type="html">&lt;hr&gt;
 
@@ -141,12 +140,12 @@
   </entry>
   <entry>
     <title>How I Overcame GMAT Critical Reasoning Questions - Reasoning from first premises</title>
-    <link rel="alternate" href="http://blog.url.com/blog/2022/10/29/gmat-critical-reasoning-from-first-premises/"/>
-    <id>http://blog.url.com/blog/2022/10/29/gmat-critical-reasoning-from-first-premises/</id>
+    <link rel="alternate" href="https://evan-tan.com/blog/2022/10/29/gmat-critical-reasoning-from-first-premises/"/>
+    <id>https://evan-tan.com/blog/2022/10/29/gmat-critical-reasoning-from-first-premises/</id>
     <published>2022-10-29T00:00:00+00:00</published>
     <updated>2026-12-28T19:17:44+08:00</updated>
     <author>
-      <name>Article Author</name>
+      <name>Evan Tan</name>
     </author>
     <content type="html">&lt;hr&gt;
 
@@ -201,12 +200,12 @@
   </entry>
   <entry>
     <title>Hello world, from Centroly</title>
-    <link rel="alternate" href="http://blog.url.com/blog/2021/07/25/hello-world-from-centroly/"/>
-    <id>http://blog.url.com/blog/2021/07/25/hello-world-from-centroly/</id>
+    <link rel="alternate" href="https://evan-tan.com/blog/2021/07/25/hello-world-from-centroly/"/>
+    <id>https://evan-tan.com/blog/2021/07/25/hello-world-from-centroly/</id>
     <published>2021-07-25T00:00:00+00:00</published>
     <updated>2026-12-28T18:16:34+08:00</updated>
     <author>
-      <name>Article Author</name>
+      <name>Evan Tan</name>
     </author>
     <content type="html">&lt;hr&gt;
 
@@ -248,12 +247,12 @@
   </entry>
   <entry>
     <title>How To Setup A Middleman Blog For Free With GitHub Pages</title>
-    <link rel="alternate" href="http://blog.url.com/blog/2020/06/28/how-to-setup-a-middleman-blog-for-free-with-github-pages/"/>
-    <id>http://blog.url.com/blog/2020/06/28/how-to-setup-a-middleman-blog-for-free-with-github-pages/</id>
+    <link rel="alternate" href="https://evan-tan.com/blog/2020/06/28/how-to-setup-a-middleman-blog-for-free-with-github-pages/"/>
+    <id>https://evan-tan.com/blog/2020/06/28/how-to-setup-a-middleman-blog-for-free-with-github-pages/</id>
     <published>2020-06-28T00:00:00+00:00</published>
     <updated>2023-03-04T22:02:55+08:00</updated>
     <author>
-      <name>Article Author</name>
+      <name>Evan Tan</name>
     </author>
     <content type="html">&lt;hr&gt;
 
@@ -359,12 +358,12 @@ git push git@github.com:evtan/evtan.github.io
   </entry>
   <entry>
     <title>Build A Company People Want To Stay With, For Their Entire Careers</title>
-    <link rel="alternate" href="http://blog.url.com/blog/2019/05/24/build-a-company-people-want-to-stay-with-for-their-entire-careers/"/>
-    <id>http://blog.url.com/blog/2019/05/24/build-a-company-people-want-to-stay-with-for-their-entire-careers/</id>
+    <link rel="alternate" href="https://evan-tan.com/blog/2019/05/24/build-a-company-people-want-to-stay-with-for-their-entire-careers/"/>
+    <id>https://evan-tan.com/blog/2019/05/24/build-a-company-people-want-to-stay-with-for-their-entire-careers/</id>
     <published>2019-05-24T00:00:00+00:00</published>
     <updated>2023-03-04T22:02:55+08:00</updated>
     <author>
-      <name>Article Author</name>
+      <name>Evan Tan</name>
     </author>
     <content type="html">&lt;hr&gt;
 
@@ -440,12 +439,12 @@ git push git@github.com:evtan/evtan.github.io
   </entry>
   <entry>
     <title>For SaaS Startup Success, Plan For 10 Years And More</title>
-    <link rel="alternate" href="http://blog.url.com/blog/2019/04/17/for-saas-startup-success-plan-for-10-years-and-more/"/>
-    <id>http://blog.url.com/blog/2019/04/17/for-saas-startup-success-plan-for-10-years-and-more/</id>
+    <link rel="alternate" href="https://evan-tan.com/blog/2019/04/17/for-saas-startup-success-plan-for-10-years-and-more/"/>
+    <id>https://evan-tan.com/blog/2019/04/17/for-saas-startup-success-plan-for-10-years-and-more/</id>
     <published>2019-04-17T00:00:00+00:00</published>
     <updated>2023-03-04T22:02:55+08:00</updated>
     <author>
-      <name>Article Author</name>
+      <name>Evan Tan</name>
     </author>
     <content type="html">&lt;hr&gt;
 
@@ -498,12 +497,12 @@ git push git@github.com:evtan/evtan.github.io
   </entry>
   <entry>
     <title>Present(ing) Futures 1 - The future Singapore economy</title>
-    <link rel="alternate" href="http://blog.url.com/blog/2016/04/04/presenting-futures-1-the-future-singapore-economy/"/>
-    <id>http://blog.url.com/blog/2016/04/04/presenting-futures-1-the-future-singapore-economy/</id>
+    <link rel="alternate" href="https://evan-tan.com/blog/2016/04/04/presenting-futures-1-the-future-singapore-economy/"/>
+    <id>https://evan-tan.com/blog/2016/04/04/presenting-futures-1-the-future-singapore-economy/</id>
     <published>2016-04-04T00:00:00+00:00</published>
     <updated>2023-03-04T22:02:55+08:00</updated>
     <author>
-      <name>Article Author</name>
+      <name>Evan Tan</name>
     </author>
     <content type="html">&lt;hr&gt;
 
