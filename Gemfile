@@ -9,16 +9,18 @@ gem 'middleman-autoprefixer'
 # Troubleshooting attempts
 
 # Dependabot alerts
-gem "addressable", ">= 2.9.0"
+gem "addressable", ">= 2.10.0"
 gem "rexml", ">= 3.3.9"
 gem "kramdown", ">= 2.3.1"
 gem "redcarpet", ">= 3.5.1"
 gem "webrick", ">= 1.8.2"
 gem 'net-ftp'
+gem "json", "~> 2.19", ">= 2.19.9"
+gem "concurrent-ruby", ">= 1.3.7"
 
 # Other gem files
-gem "activesupport", ">= 7.2.3.1"
-gem "rack", ">= 2.2.23"
+gem "activesupport", ">= 8.1.4.1"
+gem "rack", ">= 3.1.24"
 gem "middleman-syntax"
 
 gem 'middleman-livereload'
