@@ -14,12 +14,26 @@ Merging to `source` does not update the live site. Only a deploy does.
 1. Start from a clean, up-to-date `source` and create a branch, e.g. `fix/...` or `docs/...`.
 2. Make the change and keep it to what was asked. Mention other problems instead of fixing them in the same PR.
 3. Run the checks below on the branch.
-4. Push and open a PR against `source` that says what changed, how it was tested, and what wasn't tested.
-5. Wait for the GitHub checks (CodeQL) to pass.
-6. Once everything passes, merge with a merge commit and delete the branch: `gh pr merge <number> --merge --delete-branch`. If anything fails, leave the PR open and report it.
-7. Confirm the result, e.g. that the Dependabot alerts actually closed.
+4. Update this file in the same PR if needed (see "Keeping this file current").
+5. Push and open a PR against `source` that says what changed, how it was tested, and what wasn't tested.
+6. Wait for the GitHub checks (CodeQL) to pass.
+7. Once everything passes, merge with a merge commit and delete the branch: `gh pr merge <number> --merge --delete-branch`. If anything fails, leave the PR open and report it.
+8. Confirm the result, e.g. that the Dependabot alerts actually closed.
 
 Ask before deploying, or before closing PRs or deleting branches you didn't create.
+
+Evan may be editing files while you work. Check `git status` before committing, commit only the files you changed, and ask about any other edits you find.
+
+## Keeping this file current
+
+Before opening a PR, check whether it makes anything here wrong or incomplete. Update this file in the same PR when the change:
+
+- alters the workflow, commands, deploy process, hosting or Ruby version
+- moves files, or changes a layout or style convention listed here
+- turned up a pitfall that would cost the next agent time
+- follows a lasting preference Evan has stated
+
+Skip it for routine work such as new posts, text edits and small gem updates. Correct or remove outdated lines rather than only adding new ones, and leave out anything that is obvious from the code or git history.
 
 ## Commands
 
@@ -36,12 +50,19 @@ There is no test suite, so compare the site before and after the change:
 
 - Build `source` and your branch into separate folders outside the repo with `--build-dir=<path>`, then run `diff -r` on them. Only the pages you meant to change should differ. `<updated>` times in `feed.xml` come from file modification times, so ignore those.
 - Start `middleman s` and check that the pages load.
+- For layout or style changes, look at screenshots of the affected pages at 320, 390, 768 and 1440px wide, and check that nothing scrolls sideways. Wait for the full page load before measuring styles.
 - Check that commands really succeeded before trusting a comparison. If a gem update fails, the build still passes using the old gems.
 
 ## Deploying
 
 - `deploy` publishes whatever is already in `build/`. It does not build first, so run `middleman build` from an up-to-date `source` beforehand.
 - `deploy` force-pushes `build/` over `master`, so anything that exists only on `master` is lost. The custom domain file is kept in `source/CNAME` so that every build includes it. Before deploying, check that `build/CNAME` contains `evan-tan.com`; afterwards, check that the domain loads.
+
+## Hosting
+
+- Cloudflare sits in front of GitHub Pages and handles HTTPS. Its settings are in Evan's Cloudflare account, not in this repo.
+- "Always Use HTTPS" is on in Cloudflare. Don't suggest its "Full (strict)" mode or "Enforce HTTPS" in GitHub Pages without checking first: GitHub has no certificate for this domain, so either could take the site down.
+- Live pages can differ slightly from the build, because Cloudflare rewrites text that looks like an email address, such as `git@github.com`.
 
 ## Gems and security alerts
 
@@ -56,11 +77,22 @@ There is no test suite, so compare the site before and after the change:
   ```
 
 - When a PR replaces Dependabot's own PRs, offer to close them with a comment linking to the new one.
-- Ruby is pinned to 3.2.0, which no longer gets security fixes. Dependabot doesn't report this. Upgrade it in its own PR.
+- Ruby is pinned to 3.2.0, which no longer gets security fixes. Dependabot doesn't report this. Upgrade it in its own PR; 3.4 is the suggested target, and Middleman's own tests cover it.
 
 ## Content
 
 - Posts are in `source/blog/`, named `YYYY-MM-DD-title.html.md`, with `title`, `date`, `tags` and `subtitle` at the top. The template is `data/article_template.yml`.
 - Markdown is rendered by Redcarpet, set up in `config.rb`. Indented code blocks are off, so use fenced ones.
 - Page templates are in `source/*.erb` and `source/layouts/`; styles are in `source/stylesheets/all.css`.
+- Images go in `source/images/` and are linked as `/images/<name>`. Avoid linking to images on other sites, as they can disappear. Some older images still load from `data/` through GitHub.
+- The RSS feed is `source/feed.xml.builder`, served at `/feed.xml`. The site address is set in that file.
+- Homepage social buttons are in `source/index.html.erb`. Each needs an `aria-label`.
 - Posts are Evan's own writing. Don't reword them unless asked.
+
+## Layout and style
+
+- Body text is justified. Headings, code blocks, "Recent Articles" lists and Blog page titles are left-aligned.
+- On the Blog page, each date goes on its own line under the title.
+- Bullets stay inside the left edge of the text. Use Markdown lists, or put `<li>` inside `<ul>`; a bare `<li>` hangs past the margin.
+- Phone and tablet styles are in the `max-width: 768px` block at the end of `all.css`.
+- `all.css`, `_header.erb`, `_footer.erb` and most posts use Windows (CRLF) line endings. Keep them, or the diff shows the whole file as changed.
