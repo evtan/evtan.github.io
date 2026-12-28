@@ -16,7 +16,7 @@ The echo chamber problem of our online worlds is real. Despite having access to 
 
 This graphic from Pew Research captures this problem quite compellingly, showing how political beliefs in the US are drifting further apart. This certainly is not an issue restricted to just America.
 
-<img src="https://www.pewresearch.org/wp-content/uploads/sites/20/2014/06/PP-2014-06-12-polarization-1-01.png?resize=640,410" alt="Ideological divergences are growing and straining the social fabric." width="80%">
+<img src="/images/pew-political-polarization-2014.png" alt="Ideological divergences are growing and straining the social fabric." width="80%">
 <br>*Ideological divergences are growing and straining the social fabric (Credit: [Pew Research (2014)](https://www.pewresearch.org/politics/2014/06/12/section-1-growing-ideological-consistency/))*
 
 
