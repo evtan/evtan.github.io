@@ -69,7 +69,18 @@ h1, h2, h3 {
   padding-top: 0;
 }
 
+.intro {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.intro h1 {
+  margin: 0;
+}
+
 #avatar {
+  flex-shrink: 0;
   border-radius: 50%;
   width: 100px;
   height: 100px;
