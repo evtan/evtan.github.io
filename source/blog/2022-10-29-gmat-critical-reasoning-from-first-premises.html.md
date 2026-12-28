@@ -9,9 +9,10 @@ subtitle: Identify the premise(s), and validate the conclusion. This helped me r
 This was a simple technique I figured out while preparing for the GMAT, to help me break down logical problems in the critical reasoning section. I have found it to be really helpful ever since, such as when trying to reason through problems and statements being made in various situations. This helped me reach scores in the 90th percentile for verbal questions, so I hope it can help you too.
 
 When trying to reason through a scenario, it is vital to first Identify the underlying premises of the statement. To take a classic example of logical reasoning:
-<li> **Premise 1**: Socrates is a man.</li>
-<li> **Premise 2**: All men are mortal.</li>
-<li> **Conclusion**: Socrates is mortal.</li>
+
+* **Premise 1**: Socrates is a man.
+* **Premise 2**: All men are mortal.
+* **Conclusion**: Socrates is mortal.
 
 Identify the premise(s), and validate the conclusion. That's the gist! I'm surprised by how helpful this has been, especially when I'm presented with an argument that feels wrong but am finding it hard to pin down exactly why. Once I'm able to identify the underlying premises of the argument being made, I find it much easier to accept or dismiss the position with greater clarity.
 
@@ -34,8 +35,9 @@ Which one of the following most accurately expresses the principle underlying th
 ## Application
 
 Applying the process, let's identify the premises of the argument here. Without looking at the answers, we can see that:
-<li> **Premise**: Books will almost certainly contribute to the benefit of future generations.</li>
-<li> **Conclusion**: We have a moral obligation not to destroy books.</li>
+
+* **Premise**: Books will almost certainly contribute to the benefit of future generations.
+* **Conclusion**: We have a moral obligation not to destroy books.
 
 On this basis, the statement that best concurs with the above premise and conclusion, without adding, removing or modifying any propositions, is statement D.
 

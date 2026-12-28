@@ -143,7 +143,22 @@ h1, h2, h3 {
   color: #c1c1c1;
 }
 
+/* Keep bullets inside the left edge of the text */
+ul, ol {
+  margin-left: 0;
+  padding-left: 32px;
+  list-style-position: outside;
+}
+
+.article-list {
+  text-align: left;
+}
+
 .blog-link{
+  display: block;
+  width: fit-content;
+  line-height: 1.25;
+  text-align: left;
   color: #000000;
   text-decoration: none;
   font-size: 20px;
