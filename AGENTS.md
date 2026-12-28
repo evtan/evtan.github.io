@@ -41,7 +41,7 @@ There is no test suite, so compare the site before and after the change:
 ## Deploying
 
 - `deploy` publishes whatever is already in `build/`. It does not build first, so run `middleman build` from an up-to-date `source` beforehand.
-- **Deploying removes the custom domain file.** It force-pushes `build/` over `master`, and `build/` has no `CNAME`. After each deploy, restore `CNAME` on `master` with the content `evan-tan.com`, then check that the domain loads. The `CNAME` in the root of `source` is not included in the build.
+- `deploy` force-pushes `build/` over `master`, so anything that exists only on `master` is lost. The custom domain file is kept in `source/CNAME` so that every build includes it. Before deploying, check that `build/CNAME` contains `evan-tan.com`; afterwards, check that the domain loads.
 
 ## Gems and security alerts
 
