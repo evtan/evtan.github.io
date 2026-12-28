@@ -12,14 +12,12 @@
     <title>Evan Tan<%= ': ' + current_article.title unless current_article.nil? %></title>
     <%= feed_tag :atom, "#{blog.options.prefix.to_s}/feed.xml", title: "Atom Feed" %>
     <%= stylesheet_link_tag "all" %>
-    <%= javascript_include_tag "site" %>
-    <link rel="stylesheet" type="text/css" href="/stylesheets/all.css">
   </head>
 
   <body>
     <%= partial "header" %>
 
-    <section class=“post-container”>
+    <section class="post-container">
       <%= yield %>
     </section>
 

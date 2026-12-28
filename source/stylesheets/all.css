@@ -1,3 +1,7 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
 header{
   border-bottom: 2px solid #000000;
   padding: 15px;
@@ -7,14 +11,17 @@ body{
   margin: 0;
   padding: 0 20px;
   font-family: Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  line-height: 1.25;
 }
 
 .footer{
-  padding: 0 0 5px 0;
-  font-size: 10px;
+  padding: 20px 0;
+  font-size: 12px;
   clear: both;
-  position: fixed;
-  bottom:0;
   text-align: left;
   background: white;
 }
@@ -37,29 +44,53 @@ body{
 } */
 
 #blog-container {
-  width: 70%;
+  width: 100%;
+  max-width: 840px;
   padding: 20px;
   margin: auto;
-  text-align: justify;
+  text-align: left;
+  overflow-wrap: break-word;
+}
+
+#blog-container img {
+  max-width: 100%;
+  height: auto;
 }
 
 #container {
-  width: 70%;
+  width: 100%;
+  max-width: 800px;
   padding: 60px 0px;
   margin: auto;
-  text-align: justify;
+  text-align: left;
+}
+
+#container + #container {
+  padding-top: 0;
+}
+
+.intro {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.intro h1 {
+  margin: 0;
 }
 
 #avatar {
+  flex-shrink: 0;
   border-radius: 50%;
   width: 100px;
   height: 100px;
-  background-image: url("https://raw.githubusercontent.com/evtan/evtan.github.io/source/data/square-evan.PNG");
+  background-image: url("/images/evan.jpg");
   background-size: cover;
 }
 
 #about-container {
-  width: 70%;
+  width: 100%;
+  max-width: 1100px;
   padding: 60px 0px;
   margin: auto;
   display: flex;
@@ -83,7 +114,7 @@ body{
   width: 62.5%;
   float: right;
   font-size: 20px;
-  text-align: justify;
+  text-align: left;
 }
 
 @media only screen and (max-width: 768px) {
@@ -169,10 +200,9 @@ body{
 
 /* Adding social media buttons */
 #social-container {
-  width: 50%;
-  padding: 10px 5px;
-  margin: auto;
-  position: absolute;
+  display: flex;
+  gap: 8px;
+  padding: 10px 0;
 }
 
 .social{
@@ -180,49 +210,11 @@ body{
   height: 20px;
 }
 
-#social-li {
-  float: left;
-  color: white;
-  width: 20%;
-  height: auto;
-  margin: auto;
-}
-
-#social-twitter {
-  float: left;
-  color: white;
-  width: 20%;
-  height: auto;
-  margin: auto;
-}
-
-#social-gh {
-  float: left;
-  color: white;
-  width: 20%;
-  height: auto;
-  margin: auto;
-}
-
-#social-medium {
-  float: left;
-  color: white;
-  width: 20%;
-  height: auto;
-  margin: auto;
-}
-
-#social-centroly {
-  float: left;
-  color: white;
-  width: 20%;
-  height: auto;
-  margin: auto;
-}
-
 .btn {
   background-color: #ffffff;
   border: none; /* Remove borders */
+  min-width: 44px;
+  min-height: 44px;
   cursor: pointer; /* Mouse pointer on hover */
 }
 
@@ -244,4 +236,55 @@ pre {
  white-space: -pre-wrap;      /* Opera 4-6 */
  white-space: -o-pre-wrap;    /* Opera 7 */
  word-wrap: break-word;       /* Internet Explorer 5.5+ */
+}
+
+/* Phones and small tablets */
+@media only screen and (max-width: 768px) {
+  header {
+    padding: 8px 0;
+  }
+
+  .nav {
+    display: flex;
+    align-items: center;
+    padding: 0;
+  }
+
+  .logo {
+    padding: 0;
+    margin-right: auto;
+  }
+
+  .nav > li {
+    padding: 0;
+  }
+
+  .logo > a, .nav > li > a {
+    display: inline-block;
+    padding: 12px 0;
+  }
+
+  .nav > li > a {
+    padding-left: 20px;
+  }
+
+  #container, #about-container {
+    padding: 24px 0;
+  }
+
+  #blog-container {
+    padding: 8px 0 24px;
+  }
+
+  #blog-container img {
+    width: 100%;
+  }
+
+  #about-blurb {
+    font-size: 18px;
+  }
+
+  .portrait {
+    max-width: 180px;
+  }
 }
