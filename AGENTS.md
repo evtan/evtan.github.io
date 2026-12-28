@@ -12,15 +12,16 @@ Merging to `source` does not update the live site. Only a deploy does.
 ## How we work
 
 1. Start from a clean, up-to-date `source` and create a branch, e.g. `fix/...` or `docs/...`.
-2. Make the change and keep it to what was asked. Mention other problems instead of fixing them in the same PR.
+2. Make the change and keep it to what was asked. Mention other problems instead of fixing them in the same PR. Small changes from the same request can share one PR.
 3. Run the checks below on the branch.
 4. Update this file in the same PR if needed (see "Keeping this file current").
 5. Push and open a PR against `source` that says what changed, how it was tested, and what wasn't tested.
 6. Wait for the GitHub checks (CodeQL) to pass.
-7. Once everything passes, merge with a merge commit and delete the branch: `gh pr merge <number> --merge --delete-branch`. If anything fails, leave the PR open and report it.
-8. Confirm the result, e.g. that the Dependabot alerts actually closed.
+7. Leave the PR open and tell Evan it is ready, with a summary and anything worth previewing. **Merge only when Evan says to**, even if every check has passed, as there are often more commits to come. Add follow-up changes to the same PR while it is open. If a check fails, report it.
+8. When Evan gives the OK, check for commits added since your last test. If there are any, re-run the checks. Then merge with a merge commit and delete the branch: `gh pr merge <number> --merge --delete-branch`. An OK covers that PR only, not later ones.
+9. Confirm the result, e.g. that the Dependabot alerts actually closed.
 
-Ask before deploying, or before closing PRs or deleting branches you didn't create.
+Ask before merging or deploying, and before closing PRs or deleting branches you didn't create.
 
 Evan may be editing files while you work. Check `git status` before committing, commit only the files you changed, and ask about any other edits you find.
 
